@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dionccle Humor & Downloads</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:Inter, sans-serif;
+      background:linear-gradient(135deg,#ff7eb3,#65d6ff);
+      color:#fff;
+      min-height:100vh;
+      display:flex;flex-direction:column;
+    }
+    header{
+      text-align:center;padding:20px;
+      background:rgba(0,0,0,0.2);
+    }
+    header h1{
+      font-family:"Fredoka One", cursive;
+      font-size:40px;margin:0;
+    }
+    header p{margin:5px 0;font-weight:600}
+    .container{flex:1;padding:30px;max-width:900px;margin:auto}
+    .card{
+      background:rgba(0,0,0,0.2);
+      border-radius:15px;
+      padding:20px;margin:20px 0;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+      transition:transform 0.2s;
+    }
+    .card:hover{transform:scale(1.02)}
+    .card h2{margin-top:0;font-family:"Fredoka One", cursive}
+    .link-btn{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 16px;
+      background:#fff;color:#222;
+      border-radius:10px;
+      text-decoration:none;font-weight:600;
+      transition:background .2s;
+    }
+    .link-btn:hover{background:#eee}
+    .joke-box{
+      margin-top:30px;
+      text-align:center;
+      font-size:18px;
+      background:rgba(255,255,255,0.2);
+      padding:15px;border-radius:12px;
+    }
+    footer{
+      text-align:center;padding:15px;
+      background:rgba(0,0,0,0.2);
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>😂 Dionccle Links & Risadas 🎉</h1>
+    <p>Baixe o que quiser... mas não esqueça de rir um pouco 😎</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>📂 Download 1</h2>
+      <p>Arquivo super útil (ou nem tanto 🤔).</p>
+      <a href="SEU_LINK_AQUI" class="link-btn" target="_blank">Baixar Agora</a>
+    </div>
+
+    <div class="card">
+      <h2>🎵 Download 2</h2>
+      <p>Música boa... ou uma playlist de funk duvidosa 😂</p>
+      <a href="SEU_LINK_AQUI" class="link-btn" target="_blank">Ouvir/Baixar</a>
+    </div>
+
+    <div class="card">
+      <h2>📘 Download 3</h2>
+      <p>PDF com sabedoria... só que não 😅</p>
+      <a href="SEU_LINK_AQUI" class="link-btn" target="_blank">Abrir</a>
+    </div>
+
+    <div class="joke-box" id="joke">Carregando piada...</div>
+  </div>
+
+  <footer>
+    © 2025 Dionccle — Feito com amor ❤️ e memes.
+  </footer>
+
+  <script>
+    // Piadas automáticas
+    const jokes = [
+      "Por que o computador foi ao médico? Porque estava com vírus! 🤒💻",
+      "Programador não morre, ele só perde a memória! 🧠😂",
+      "Qual o animal mais tecnológico? O mouse! 🐭",
+      "Minha vida amorosa é igual software em beta: cheia de bugs! 💔",
+      "Se rir engorda, eu já deveria estar obeso de tanto meme. 🤣"
+    ];
+    const jokeBox = document.getElementById("joke");
+    function showJoke(){
+      const random = jokes[Math.floor(Math.random()*jokes.length)];
+      jokeBox.textContent = random;
+    }
+    showJoke();
+    setInterval(showJoke, 5000); // troca piada a cada 5s
+  </script>
+</body>
+</html>
